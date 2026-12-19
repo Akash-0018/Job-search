@@ -35,3 +35,36 @@ def test_jobspy_rows():
                     "currency": "INR", "interval": "monthly", "is_remote": True}, "linkedin")
     assert m.remote and parse_salary_lpa(m.salary_text) == (6, 6)
     assert row_to_job({"title": nan, "job_url": "u"}, "indeed") is None
+
+
+def test_stack_exclusions():
+    import datetime as dt
+    import yaml
+    from pathlib import Path
+    from src.filters import check
+    from src.models import Job
+
+    root = Path(__file__).resolve().parent.parent
+    akash_cfg = yaml.safe_load((root / "profiles/akash.yaml").read_text())
+    bharu_cfg = yaml.safe_load((root / "profiles/bharu.yaml").read_text())
+    today = dt.date(2026, 12, 19)
+
+    java_jd = Job(id="1", title="Backend Engineer", company="Acme", location="Bengaluru",
+                  url="https://x/1", source="LinkedIn",
+                  description="We need Python and Java Spring Boot experience.", posted="2026-12-19")
+    assert check(java_jd, akash_cfg, today, 3) == "description excluded (unwanted stack)"
+
+    js_jd = Job(id="2", title="AI Engineer", company="Acme", location="Bengaluru",
+                url="https://x/2", source="LinkedIn",
+                description="Python, FastAPI, LLM, and JavaScript experience.", posted="2026-12-19")
+    assert check(js_jd, akash_cfg, today, 3) is None
+
+    py_title = Job(id="3", title="Junior Python Developer", company="Acme", location="Chennai",
+                   url="https://x/3", source="LinkedIn",
+                   description="Java and SQL.", posted="2026-12-19")
+    assert check(py_title, bharu_cfg, today, 3) == "title excluded (seniority or stack)"
+
+    py_jd = Job(id="4", title="Backend Engineer", company="Acme", location="Chennai",
+                url="https://x/4", source="LinkedIn",
+                description="Looking for Java and Python backend engineer with SQL.", posted="2026-12-19")
+    assert check(py_jd, bharu_cfg, today, 3) == "description excluded (unwanted stack)"

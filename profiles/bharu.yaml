@@ -47,7 +47,10 @@ search:
   # Kept junior/fresher friendly: does NOT exclude intern, trainee, fresher, junior, associate.
   title_exclude: [senior, sr, lead, staff, principal, manager, head, director, architect, vp,
                   devops, sre, data analyst, data engineer, qa, sdet, test, sales, presales,
-                  pre-sales, .net, dotnet, c#, php, ruby, android, ios, flutter, embedded]
+                  pre-sales, .net, dotnet, c#, php, ruby, android, ios, flutter, embedded, python]
+
+  # Descriptions containing any of these words are skipped (whole words).
+  jd_exclude: [python]
 
   locations: [chennai, bangalore, bengaluru]
   include_remote: true
@@ -66,4 +69,4 @@ search:
 
 profile_keywords: [java, core java, spring, spring boot, microservices, hibernate, jpa, rest api,
                    restful, mysql, sql, react, react.js, javascript, html5, css3, bootstrap, git,
-                   github, django, python, oop, multithreading, collections, maven, postman, agile]
+                   github, oop, multithreading, collections, maven, postman, agile]

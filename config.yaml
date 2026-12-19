@@ -1,7 +1,7 @@
 # Job Radar shared configuration. Each person's own settings are in profiles/.
 timezone: Asia/Kolkata
 
-# One page per person, published at /<id>/ (for example /akash/ and /surya/).
+# One page per person, published at /<id>/ (for example /akash/).
 # To add someone, copy a profile .yaml and .md, edit them, and add a line here.
 # Submodules live inside a person's page (for example /akash/bharu/).
 profiles:
@@ -9,8 +9,6 @@ profiles:
     file: profiles/akash.yaml
     submodules:
       - {id: bharu, file: profiles/bharu.yaml, subname: Bharu}
-  - id: surya
-    file: profiles/surya.yaml
 
 scoring:
   # AI options, tried in this order. If one is busy (overloaded or rate-limited), the next

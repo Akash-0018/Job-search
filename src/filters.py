@@ -114,6 +114,10 @@ def check(job, cfg: dict, today: dt.date, lookback_days: int):
     if any(_has_word(title, w) for w in s["title_exclude"]):
         return "title excluded (seniority or stack)"
 
+    jd_exclude = s.get("jd_exclude") or []
+    if jd_exclude and any(_has_word(job.description.lower(), w) for w in jd_exclude):
+        return "description excluded (unwanted stack)"
+
     bucket = role_bucket(job, s["roles"])
     if not bucket:
         return "not a target role"

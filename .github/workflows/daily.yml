@@ -2,9 +2,8 @@ name: Daily job radar
 
 on:
   schedule:
-    # 02:30 UTC = 08:00 IST. GitHub can start scheduled runs 5-30+ minutes late,
-    # so this leaves room for the run to finish before 9:00 AM.
-    - cron: "45 1 * * *"
+    # 03:30 UTC = 09:00 IST everyday
+    - cron: "30 3 * * *"
   workflow_dispatch: {}   # lets you run it manually from the Actions tab
 
 permissions:

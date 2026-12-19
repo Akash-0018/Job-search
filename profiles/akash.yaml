@@ -44,6 +44,9 @@ search:
                   intern, internship, trainee, java, .net, dotnet, android, ios, frontend,
                   front-end, front end, qa, sdet, test, sales, devops, data analyst, vp]
 
+  # Descriptions containing any of these words are skipped (whole words).
+  jd_exclude: [java]
+
   locations: [bangalore, bengaluru, chennai]
   include_remote: true          # 100% remote roles, if open to India-based people
   exclude_hybrid_remote: true
@@ -61,7 +64,8 @@ search:
 
 # Skills that make a job a better match (used to pre-rank before the AI scores).
 profile_keywords: [python, fastapi, django, flask, llm, rag, retrieval, embeddings, vector,
-                   langchain, agent, agents, gemini, openai, vertex, google adk, mcp, prompt,
-                   tool calling, postgresql, postgres, sql, aws, lambda, ecs, docker, gcp,
-                   google cloud, pub/sub, rest api, microservices, multi-tenant, saas,
-                   stripe, webhooks, oauth, pytest, n8n, chromadb, opensearch, event-driven]
+                   langchain, agent, agents, gemini, openai, ollama, vertex, azure, azure ai,
+                   google adk, mcp, prompt, tool calling, guardrails, postgresql, postgres, sql,
+                   aws, lambda, ecs, docker, gcp, google cloud, pub/sub, rest api, microservices,
+                   multi-tenant, saas, stripe, webhooks, oauth, pytest, n8n, chromadb, pinecone,
+                   opensearch, event-driven]
