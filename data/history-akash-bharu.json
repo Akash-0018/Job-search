@@ -107603,6 +107603,852 @@
    "t": "Senior Enterprise Account Executive, Ventures",
    "d": "2026-12-31",
    "s": "Career page"
+  },
+  "d66c822d8c1bce3f": {
+   "c": "avathon",
+   "t": "AI Engineer, Spares Planning",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "ece179e0c7cb2c45": {
+   "c": "gsk",
+   "t": "Engineer II, Forward Deployed Engineer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "790c9bc641cd919b": {
+   "c": "avathon",
+   "t": "AI Scientist, Spares Planning",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "8f5f11276efd26bd": {
+   "c": "avathon",
+   "t": "AI Engineer, Data Foundation",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "e35b76632e06b706": {
+   "c": "avathon",
+   "t": "Design Lead, Manufacturing Intelligence",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "6b23bb4a3ad0bf65": {
+   "c": "infosys",
+   "t": "Data Scientist, AI/ML/DL Engineer, GenAI Engineer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "a896a5f2faee6292": {
+   "c": "avathon",
+   "t": "Engineering Lead, Sourcing Strategy & Material Cost",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "4aec1ab989c629aa": {
+   "c": "levi strauss",
+   "t": "Engineer I, Systems Reliability Engineering",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "4c0dda502f95c515": {
+   "c": "levi strauss",
+   "t": "Lead Engineer, Software",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "472d5db31247df8c": {
+   "c": "levi strauss",
+   "t": "Engineering Manager, Systems Reliability Engineering",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "57aaf13e365bff18": {
+   "c": "amazon com",
+   "t": "Software Development Engineer, RBS Tech",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "03473ba8ff045bde": {
+   "c": "lumen",
+   "t": "INFORMATION SECURITY CONSULTANT II",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "8be78019faac270f": {
+   "c": "kidde deugra brandschutzsysteme gmbh",
+   "t": "Senior Principal Engineer - FPGA",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "f4b5b36d0c67d8ca": {
+   "c": "vonage",
+   "t": "Senior Software Engineer (C# + Vue.Js/React.Js)",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "72ac28fd54ef773c": {
+   "c": "cast ai",
+   "t": "Senior Platform & Quality Engineer | India",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "f5c2db1beb130d23": {
+   "c": "tata consultancy services",
+   "t": "AWS Java Full Stack Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "88c2579a8d40df08": {
+   "c": "eurofins",
+   "t": "Senior .NET Full stack Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "445a160c8524772d": {
+   "c": "infosys",
+   "t": "Computer Vision Developer Infosys",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "3de8325ef1395279": {
+   "c": "infosys",
+   "t": "Computer Vision Engineer_2026",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "90b6759842c2298d": {
+   "c": "infosys",
+   "t": "Computer Vision Developer (5-10 YEARS)- PAN INDIA",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "8bb1a63aea82a07c": {
+   "c": "infosys",
+   "t": "Computer Vision Engineer_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "21affa65758cacbd": {
+   "c": "divini software",
+   "t": "Senior Scala Backend Engineer - Scala REST API Kafka AWS Docker",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "3506c8e3f3d74840": {
+   "c": "jpmorganchase",
+   "t": "Lead Software Engineer - Python, Flask, PostgreSQL",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "9f86a9b862f52e0b": {
+   "c": "d e shaw india private limited",
+   "t": "Principal Manager, Tech (PythonInfra)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "268dd962ac4f57c7": {
+   "c": "eci",
+   "t": "Lead Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "ac46067ad88a3b75": {
+   "c": "target",
+   "t": "Sr Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "83a6e3b9f64a962c": {
+   "c": "universal robots",
+   "t": "Software Engineer - Simulation (Universal Robots, Bangalore - India)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "350b59e36af5b965": {
+   "c": "paypal",
+   "t": "Senior Software Engineer - Fullstack",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "2c862b388fb3ea06": {
+   "c": "infosys",
+   "t": "Python full stack Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "43c5f6f0b8ac9aea": {
+   "c": "trintech",
+   "t": "Principal Software Eng",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "dfa15b8efd6698b4": {
+   "c": "burns mcdonnell india",
+   "t": "Technical Lead – Python (Engineering Domain)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5a34a3c52358a160": {
+   "c": "amazon",
+   "t": "Programmer Analyst II, Relay Product Excellence Agentic Solutions",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5ee3c98fb0cfbb52": {
+   "c": "people inc",
+   "t": "Workflow Engineer, 1",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "98b0c2d1bb44667b": {
+   "c": "sonicwall",
+   "t": "Senior Software Engineer – Cloud Network Management",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "aa961af654cbda1a": {
+   "c": "warner music group",
+   "t": "Application Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "c2da18c5b874c08c": {
+   "c": "infosys",
+   "t": "Python full stack Developer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "cc67bd8a37cd86d5": {
+   "c": "global technology excellence center",
+   "t": "Senior Frappe Full Stack Developer, Consultant & Technical Mentor",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "0fa362d4831f1aac": {
+   "c": "bestq",
+   "t": "QA SDET",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "18a1e776abb5853e": {
+   "c": "infosys",
+   "t": "Reactjs and Nodejs Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "6ca76333e34592be": {
+   "c": "infosys",
+   "t": "Spark Scala Developer(6-8yrs)-Pan India",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "e0b919de8be1743d": {
+   "c": "ankyah infinity",
+   "t": "Dotnet Fullstack - React/Angular",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "1a02892528704262": {
+   "c": "alchemy technology consulting",
+   "t": "ServiceNow Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "1b145e1c5fa10f2e": {
+   "c": "alchemy technology consulting",
+   "t": "Senior ServiceNow Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "b9acf4d233c0bde7": {
+   "c": "geval6",
+   "t": "Senior Application Security",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "660972e98d5ae68a": {
+   "c": "honeybee tech solutions",
+   "t": "Data Engineer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "8efc0d45b7b4489a": {
+   "c": "metrust consultancy",
+   "t": "Senior Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "e10adb0837b496db": {
+   "c": "kyndryl",
+   "t": "Full Stack Modernization Engineer (.NET, React & Cloud)",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "b8f6bb0155d51697": {
+   "c": "infosys",
+   "t": "Computer Vision Engineer_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "3adf743e9680193e": {
+   "c": "hexaware technologies",
+   "t": "Hexaware Hiring_Senior Generative AI Engineer_Walkin Drive_Chennai Loc",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "a3becab5c342c9d8": {
+   "c": "divini software",
+   "t": "Senior Scala Backend Engineer - Scala REST API Kafka AWS Docker",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "c4ed33e0b0a9ae23": {
+   "c": "hexaware technologies",
+   "t": "Walk-in || Hexaware Walkin Drive_Chennai_Senior Data Scientist 10th January",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "b4233d0d043efc5a": {
+   "c": "infosys",
+   "t": "Generative AI Engineer_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "dc9a5f6b4f0988d2": {
+   "c": "engradar",
+   "t": "Principal Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "f1531fb7a080d1a2": {
+   "c": "agmio",
+   "t": "Engineer Intern",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "edb46a63caba0404": {
+   "c": "aditi consulting",
+   "t": "Analyst/Developer - Speciality",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "57b74434198009a2": {
+   "c": "cognizant",
+   "t": "Fast API -Senior Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "b69b6554b8fb0c1f": {
+   "c": "ciklum india",
+   "t": "Senior AI Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "aa99e0f271ac3517": {
+   "c": "philips",
+   "t": "Intern - Software developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "19d1ee1975d2d94c": {
+   "c": "citi",
+   "t": "Senior Data Platform Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "bbdfb591760040a8": {
+   "c": "grundfos",
+   "t": "IS Data Scientist",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "95368b5c5adb677e": {
+   "c": "induz ai technologies",
+   "t": "Technical Coordinator (Embedded Systems)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "7c34eab6b659fb85": {
+   "c": "infosys",
+   "t": "Spark Scala Developer(6-8yrs)-Pan India",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "70bfd4add4321f6e": {
+   "c": "infosys",
+   "t": "Java Developer + React",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "21226c99621f1495": {
+   "c": "tata consultancy services",
+   "t": "Walk-in || AWS Java full stack Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "1664f41b0c7b1ddc": {
+   "c": "virtusa",
+   "t": "Full Stack Developer (Java, Spring Boot, ReactJS)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "37725c6e5273f29d": {
+   "c": "ubs",
+   "t": "AI Engineer (Forward Deployed), AI Solutions",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "379f34ac3ad5a676": {
+   "c": "ubs",
+   "t": "AI Pod Technical Lead, AI Solutions",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "700d22385860bdaa": {
+   "c": "gebbs healthcare solutions",
+   "t": "Vice President - Customer Engineering ( US Healthcare)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "c15a1021e5d7c220": {
+   "c": "people tech technology",
+   "t": "Forward Deployed Software Engineer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "ddcc3cb9c75f8a95": {
+   "c": "hireflex247 india",
+   "t": "AI / LLM Engineer – Contract",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "1da48f4c29c57f02": {
+   "c": "cognna",
+   "t": "Staff AI Engineer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "e0498cedc35fc36f": {
+   "c": "cognna",
+   "t": "Senior Data Engineer - 3-months Contract",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "01746b410387b8ee": {
+   "c": "follex technology solutions",
+   "t": "Artificial Intelligence Engineer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "e4e698e9e676ca7a": {
+   "c": "birlasoft",
+   "t": "Generative AI Lead",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "1db0040e6356fc5e": {
+   "c": "urbanfix",
+   "t": "Senior Artificial Intelligence Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "2b95a72fc74b9599": {
+   "c": "teertham",
+   "t": "Agentic AI engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "ccdc536c351c13f8": {
+   "c": "kkr",
+   "t": "AI Engineer - AI, Data & Platforms - Assistant Vice President/Vice President",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "2c4dc491d6a98095": {
+   "c": "the hartford india",
+   "t": "Lead Software Engineer – AI & Agentic Engineering",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "c6d1297a74fa9a06": {
+   "c": "milliman india",
+   "t": "AI Engineer III",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "baeccf8c204ffbb0": {
+   "c": "level ai",
+   "t": "Senior Machine Learning Engineer (Bangalore/Noida Location)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "164b0560c6f86929": {
+   "c": "milliman india",
+   "t": "AI ML Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "a6833a676170c2a1": {
+   "c": "pssglobaltech",
+   "t": "Senior Backend Engineer – Python/TypeScript, LLM & AI Agents (Remote)",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "500b33eaf3c345e8": {
+   "c": "newsweek",
+   "t": "AI Engineer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "f36f569f5384324d": {
+   "c": "edmyst",
+   "t": "Head of Technology & Solutions (AI SaaS / GovTech Product)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "86840b0ee442a5f3": {
+   "c": "synoris",
+   "t": "Forward Deployment Engineer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "93734c3c70f790c5": {
+   "c": "aditi consulting",
+   "t": "API Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "9b901d9ddc4875f7": {
+   "c": "archer",
+   "t": "AI Native Software Engineer (Java Full Stack Development, 5-7 yrs)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "bb34cc3c02fb3824": {
+   "c": "citi",
+   "t": "Java Senior Programmer Analyst",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "36970e9176b9190a": {
+   "c": "citi",
+   "t": "Applications Development - Assistant Vice President",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "2efec05d55604e26": {
+   "c": "raspberry infosystems",
+   "t": "Software Support Executive",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "cd4f6aaad36796ec": {
+   "c": "infosys",
+   "t": "Java Developer with Kafka_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "950504e523049594": {
+   "c": "colan infotech",
+   "t": "Xstore Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "dbf1af26a2e82a23": {
+   "c": "infosys",
+   "t": "ava Full stack Developer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "aaf9c3bffda721b2": {
+   "c": "siri tech solutions",
+   "t": "Java Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "6ecba290eb611b73": {
+   "c": "infosys",
+   "t": "Java Spring Boot Microservices Developer(5-15 Years)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "54b76ee4692e34fc": {
+   "c": "mphasis",
+   "t": "Senior Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5fe17057d80a049e": {
+   "c": "simplotel",
+   "t": "Interesting Job Opportunity: Simplotel Technologies - Senior Software Engineer - Java/Spring Boot",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "66b180909a76a02a": {
+   "c": "huntingcube",
+   "t": "Senior Backend Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "c089ee17fd79aac9": {
+   "c": "erelego technologies pvt ltd etpl",
+   "t": "Staff Engineer (Java)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5e85b6e2bb4802b2": {
+   "c": "amazon music",
+   "t": "Sr. Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "115b2f3e892b8512": {
+   "c": "solarwinds",
+   "t": "Senior Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "b0dcc6e800e6c1f5": {
+   "c": "levi strauss co",
+   "t": "Engineer III, Software",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "c0baa12e19efe623": {
+   "c": "amazon",
+   "t": "Software dev engineer, WWGST Workforce management",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "fc74fcf08573f762": {
+   "c": "amazon",
+   "t": "Sr. Software Dev Engineer, Advertising Core Infra",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "cb5f00ae3d9aaa9a": {
+   "c": "aditi consulting",
+   "t": "Software Dev Engineer I",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "56e1ded721389b99": {
+   "c": "cs for all",
+   "t": "Product Engineers-II (Bengaluru)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "34226d9d73ac5e8d": {
+   "c": "talentrabbit",
+   "t": "Android Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "1a6f9e2cb9b921df": {
+   "c": "thomson reuters",
+   "t": "Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "776b80785b195810": {
+   "c": "motorola solutions",
+   "t": "Software Engineer (Java, Android/Kotlin/IOS/Javascript)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "226e716cd26fbc40": {
+   "c": "ring",
+   "t": "Software Development Engineer, Sidewalk Cloud, Sidewalk Cloud",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "447a3b90cbfdcf67": {
+   "c": "infosys",
+   "t": "ava Full stack Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "3e5a0f03d975c521": {
+   "c": "infosys",
+   "t": "PLM Windchill Consultant",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "6f3f697588a2f6c5": {
+   "c": "alphasense",
+   "t": "Join AlphaSense India Talent Community",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "cf7a04dc91a43a56": {
+   "c": "amazon music",
+   "t": "Software Development Engineer II, Amazon Music International Tech",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "436e640b81ed42db": {
+   "c": "infosys",
+   "t": "Java Developer with Kafka_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "1a766de2ae4ed601": {
+   "c": "radial inc",
+   "t": "Principal - bnode",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "f3b8077e4ecaa812": {
+   "c": "valeo",
+   "t": "Technical Lead - GISOCC Office IS",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "cb0e491e36121330": {
+   "c": "altraize",
+   "t": "SPFx Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "1bf16322943047bb": {
+   "c": "walmart global tech india",
+   "t": "STAFF, SOFTWARE ENGINEER - Full Stack",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "4b86425e0816d990": {
+   "c": "amazon",
+   "t": "SDE II, Amazon Business India",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5c51ab8679c8aa86": {
+   "c": "syndigo",
+   "t": "Senior Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "dec04319c7944956": {
+   "c": "amazon",
+   "t": "Software Development Engineer, Amazon Business India",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5d3a3dce3202e9c5": {
+   "c": "ge vernova",
+   "t": "Staff Software Engineer- C# Fullstack",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "a0726470f5323fcd": {
+   "c": "edmyst",
+   "t": "Forward Deployment Engineer (FDE)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "72d7c97bdcf10776": {
+   "c": "think people solutions",
+   "t": "Ping Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "6f13758bd58c4a2f": {
+   "c": "infosys",
+   "t": "Java Spring boot Microservices",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "a6178336dd2450a9": {
+   "c": "infosys",
+   "t": "Java spring microservices (5-9 Years)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "7b8f5b68673da1f1": {
+   "c": "fujitsu",
+   "t": "Senior Technical Consultant - Oracle Integration Cloud (OIC) - 16007 - FJ11",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "6fe3fe9f722f8fc0": {
+   "c": "grundfos",
+   "t": "IS Senior System Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "32de29c9ba6317ec": {
+   "c": "appian",
+   "t": "Senior Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "8d76d38e76cb2ea4": {
+   "c": "infosys",
+   "t": "Java Spring boot Microservices",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "aaea0e26f9c83526": {
+   "c": "infosys",
+   "t": "Java Springboot Microservices, Rest API",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "ff2fc81d075f189d": {
+   "c": "deutsche bank",
+   "t": "Full Stack Engineer, AS",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "3137ae6f75f86910": {
+   "c": "hsbc",
+   "t": "Lead engineering manager / Associate Director, Software Engineering Specialist",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "958f85ba5a01a76d": {
+   "c": "aic iron industries",
+   "t": "Software Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "ef16af881abb6b22": {
+   "c": "siri tech solutions",
+   "t": "Java Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "2fae804a7358a04c": {
+   "c": "infosys",
+   "t": "Java Developer with Kafka_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "485db0fb51b18198": {
+   "c": "infosys",
+   "t": "Java Developer with Kafka_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "d58673c18697dc5c": {
+   "c": "numerix",
+   "t": "Lead Software Developer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "ef7c56478972bd35": {
+   "c": "databricks",
+   "t": "Revenue Operations Manager",
+   "d": "2027-01-01",
+   "s": "Career page"
+  },
+  "272ebc4b51cb4a8d": {
+   "c": "mongodb",
+   "t": "Senior Manager, Strategic Intelligence",
+   "d": "2027-01-01",
+   "s": "Career page"
   }
  },
  "board_counts": {
@@ -107754,6 +108600,10 @@
    "2026-12-31": {
     "total": 684,
     "india": 48
+   },
+   "2027-01-01": {
+    "total": 683,
+    "india": 48
    }
   },
   "mongodb": {
@@ -107904,6 +108754,10 @@
    "2026-12-31": {
     "total": 430,
     "india": 83
+   },
+   "2027-01-01": {
+    "total": 426,
+    "india": 83
    }
   },
   "twilio": {
@@ -108052,6 +108906,10 @@
     "india": 10
    },
    "2026-12-31": {
+    "total": 111,
+    "india": 10
+   },
+   "2027-01-01": {
     "total": 111,
     "india": 10
    }
@@ -108204,6 +109062,10 @@
    "2026-12-31": {
     "total": 295,
     "india": 9
+   },
+   "2027-01-01": {
+    "total": 293,
+    "india": 9
    }
   },
   "gitlab": {
@@ -108354,6 +109216,10 @@
    "2026-12-31": {
     "total": 243,
     "india": 17
+   },
+   "2027-01-01": {
+    "total": 242,
+    "india": 17
    }
   },
   "cred": {
@@ -108502,6 +109368,10 @@
     "india": 8
    },
    "2026-12-31": {
+    "total": 12,
+    "india": 8
+   },
+   "2027-01-01": {
     "total": 12,
     "india": 8
    }
@@ -108654,6 +109524,10 @@
    "2026-12-31": {
     "total": 61,
     "india": 60
+   },
+   "2027-01-01": {
+    "total": 61,
+    "india": 60
    }
   },
   "sarvam ai": {
@@ -108804,11 +109678,14 @@
    "2026-12-31": {
     "total": 48,
     "india": 48
+   },
+   "2027-01-01": {
+    "total": 48,
+    "india": 48
    }
   }
  },
  "shortlist": {
-  "2026-12-25": [],
   "2026-12-26": [],
   "2026-12-27": [],
   "2026-12-28": [
@@ -109079,56 +109956,10 @@
     "first_seen": "2026-12-30"
    }
   ],
-  "2026-12-31": []
+  "2026-12-31": [],
+  "2027-01-01": []
  },
  "runs": [
-  {
-   "date": "2026-12-04",
-   "time": "08:04",
-   "collected": 3053,
-   "unique": 2630,
-   "new": 538,
-   "passed_filters": 17,
-   "scored": 17,
-   "shortlisted": 3,
-   "ai_scoring": true,
-   "ai_scored": 17,
-   "carried_over": 0,
-   "notes": [],
-   "sources": {
-    "LinkedIn": {
-     "jobs": 310,
-     "searches": 28,
-     "failed": 0
-    },
-    "Indeed": {
-     "jobs": 284,
-     "searches": 28,
-     "failed": 0
-    },
-    "Naukri": {
-     "jobs": 340,
-     "searches": 28,
-     "failed": 0
-    },
-    "Career pages": {
-     "jobs": 2119,
-     "companies": 8
-    }
-   },
-   "skipped": {
-    "title excluded (seniority or stack)": 280,
-    "not a target role": 203,
-    "needs more experience": 23,
-    "outside Bangalore/Chennai": 15,
-    "AI: experience level doesn't fit": 7,
-    "fit score too low": 6,
-    "estimated salary below 4 LPA": 1
-   },
-   "errors": [],
-   "tracking_days": 12,
-   "mock": false
-  },
   {
    "date": "2026-12-05",
    "time": "15:19",
@@ -110476,6 +111307,53 @@
    },
    "errors": [],
    "tracking_days": 39,
+   "mock": false
+  },
+  {
+   "date": "2027-01-01",
+   "time": "17:01",
+   "collected": 2318,
+   "unique": 2064,
+   "new": 141,
+   "passed_filters": 2,
+   "scored": 2,
+   "shortlisted": 0,
+   "ai_scoring": true,
+   "ai_scored": 2,
+   "carried_over": 0,
+   "notes": [],
+   "sources": {
+    "LinkedIn": {
+     "jobs": 170,
+     "searches": 19,
+     "failed": 0
+    },
+    "Indeed": {
+     "jobs": 46,
+     "searches": 19,
+     "failed": 0
+    },
+    "Naukri": {
+     "jobs": 226,
+     "searches": 19,
+     "failed": 0
+    },
+    "Career pages": {
+     "jobs": 1876,
+     "companies": 8
+    }
+   },
+   "skipped": {
+    "title excluded (seniority or stack)": 66,
+    "not a target role": 32,
+    "description excluded (unwanted stack)": 27,
+    "needs more experience": 10,
+    "outside Bangalore/Chennai": 2,
+    "salary below 4 LPA": 2,
+    "AI: experience level doesn't fit": 2
+   },
+   "errors": [],
+   "tracking_days": 40,
    "mock": false
   }
  ],

@@ -185567,6 +185567,786 @@
    "t": "Senior Enterprise Account Executive, Ventures",
    "d": "2026-12-31",
    "s": "Career page"
+  },
+  "d66c822d8c1bce3f": {
+   "c": "avathon",
+   "t": "AI Engineer, Spares Planning",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "ece179e0c7cb2c45": {
+   "c": "gsk",
+   "t": "Engineer II, Forward Deployed Engineer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "790c9bc641cd919b": {
+   "c": "avathon",
+   "t": "AI Scientist, Spares Planning",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "8f5f11276efd26bd": {
+   "c": "avathon",
+   "t": "AI Engineer, Data Foundation",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "e35b76632e06b706": {
+   "c": "avathon",
+   "t": "Design Lead, Manufacturing Intelligence",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "6b23bb4a3ad0bf65": {
+   "c": "infosys",
+   "t": "Data Scientist, AI/ML/DL Engineer, GenAI Engineer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "a896a5f2faee6292": {
+   "c": "avathon",
+   "t": "Engineering Lead, Sourcing Strategy & Material Cost",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "4aec1ab989c629aa": {
+   "c": "levi strauss",
+   "t": "Engineer I, Systems Reliability Engineering",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "4c0dda502f95c515": {
+   "c": "levi strauss",
+   "t": "Lead Engineer, Software",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "472d5db31247df8c": {
+   "c": "levi strauss",
+   "t": "Engineering Manager, Systems Reliability Engineering",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "57aaf13e365bff18": {
+   "c": "amazon com",
+   "t": "Software Development Engineer, RBS Tech",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "8be78019faac270f": {
+   "c": "kidde deugra brandschutzsysteme gmbh",
+   "t": "Senior Principal Engineer - FPGA",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "f4b5b36d0c67d8ca": {
+   "c": "vonage",
+   "t": "Senior Software Engineer (C# + Vue.Js/React.Js)",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "72ac28fd54ef773c": {
+   "c": "cast ai",
+   "t": "Senior Platform & Quality Engineer | India",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "f5c2db1beb130d23": {
+   "c": "tata consultancy services",
+   "t": "AWS Java Full Stack Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "88c2579a8d40df08": {
+   "c": "eurofins",
+   "t": "Senior .NET Full stack Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "445a160c8524772d": {
+   "c": "infosys",
+   "t": "Computer Vision Developer Infosys",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "3de8325ef1395279": {
+   "c": "infosys",
+   "t": "Computer Vision Engineer_2026",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "90b6759842c2298d": {
+   "c": "infosys",
+   "t": "Computer Vision Developer (5-10 YEARS)- PAN INDIA",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "8bb1a63aea82a07c": {
+   "c": "infosys",
+   "t": "Computer Vision Engineer_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "21affa65758cacbd": {
+   "c": "divini software",
+   "t": "Senior Scala Backend Engineer - Scala REST API Kafka AWS Docker",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "9f86a9b862f52e0b": {
+   "c": "d e shaw india private limited",
+   "t": "Principal Manager, Tech (PythonInfra)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "268dd962ac4f57c7": {
+   "c": "eci",
+   "t": "Lead Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "ac46067ad88a3b75": {
+   "c": "target",
+   "t": "Sr Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "83a6e3b9f64a962c": {
+   "c": "universal robots",
+   "t": "Software Engineer - Simulation (Universal Robots, Bangalore - India)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "350b59e36af5b965": {
+   "c": "paypal",
+   "t": "Senior Software Engineer - Fullstack",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "2c862b388fb3ea06": {
+   "c": "infosys",
+   "t": "Python full stack Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "43c5f6f0b8ac9aea": {
+   "c": "trintech",
+   "t": "Principal Software Eng",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "dfa15b8efd6698b4": {
+   "c": "burns mcdonnell india",
+   "t": "Technical Lead – Python (Engineering Domain)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5ee3c98fb0cfbb52": {
+   "c": "people inc",
+   "t": "Workflow Engineer, 1",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "98b0c2d1bb44667b": {
+   "c": "sonicwall",
+   "t": "Senior Software Engineer – Cloud Network Management",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "aa961af654cbda1a": {
+   "c": "warner music group",
+   "t": "Application Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "c2da18c5b874c08c": {
+   "c": "infosys",
+   "t": "Python full stack Developer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "cc67bd8a37cd86d5": {
+   "c": "global technology excellence center",
+   "t": "Senior Frappe Full Stack Developer, Consultant & Technical Mentor",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "0fa362d4831f1aac": {
+   "c": "bestq",
+   "t": "QA SDET",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "6ca76333e34592be": {
+   "c": "infosys",
+   "t": "Spark Scala Developer(6-8yrs)-Pan India",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "e0b919de8be1743d": {
+   "c": "ankyah infinity",
+   "t": "Dotnet Fullstack - React/Angular",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "1a02892528704262": {
+   "c": "alchemy technology consulting",
+   "t": "ServiceNow Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "1b145e1c5fa10f2e": {
+   "c": "alchemy technology consulting",
+   "t": "Senior ServiceNow Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "b9acf4d233c0bde7": {
+   "c": "geval6",
+   "t": "Senior Application Security",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "660972e98d5ae68a": {
+   "c": "honeybee tech solutions",
+   "t": "Data Engineer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "8efc0d45b7b4489a": {
+   "c": "metrust consultancy",
+   "t": "Senior Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "e10adb0837b496db": {
+   "c": "kyndryl",
+   "t": "Full Stack Modernization Engineer (.NET, React & Cloud)",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "b8f6bb0155d51697": {
+   "c": "infosys",
+   "t": "Computer Vision Engineer_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "3adf743e9680193e": {
+   "c": "hexaware technologies",
+   "t": "Hexaware Hiring_Senior Generative AI Engineer_Walkin Drive_Chennai Loc",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "a3becab5c342c9d8": {
+   "c": "divini software",
+   "t": "Senior Scala Backend Engineer - Scala REST API Kafka AWS Docker",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "c4ed33e0b0a9ae23": {
+   "c": "hexaware technologies",
+   "t": "Walk-in || Hexaware Walkin Drive_Chennai_Senior Data Scientist 10th January",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "b4233d0d043efc5a": {
+   "c": "infosys",
+   "t": "Generative AI Engineer_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "dc9a5f6b4f0988d2": {
+   "c": "engradar",
+   "t": "Principal Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "f1531fb7a080d1a2": {
+   "c": "agmio",
+   "t": "Engineer Intern",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "edb46a63caba0404": {
+   "c": "aditi consulting",
+   "t": "Analyst/Developer - Speciality",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "57b74434198009a2": {
+   "c": "cognizant",
+   "t": "Fast API -Senior Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "aa99e0f271ac3517": {
+   "c": "philips",
+   "t": "Intern - Software developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "19d1ee1975d2d94c": {
+   "c": "citi",
+   "t": "Senior Data Platform Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "bbdfb591760040a8": {
+   "c": "grundfos",
+   "t": "IS Data Scientist",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "95368b5c5adb677e": {
+   "c": "induz ai technologies",
+   "t": "Technical Coordinator (Embedded Systems)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "7c34eab6b659fb85": {
+   "c": "infosys",
+   "t": "Spark Scala Developer(6-8yrs)-Pan India",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "70bfd4add4321f6e": {
+   "c": "infosys",
+   "t": "Java Developer + React",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "21226c99621f1495": {
+   "c": "tata consultancy services",
+   "t": "Walk-in || AWS Java full stack Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "1664f41b0c7b1ddc": {
+   "c": "virtusa",
+   "t": "Full Stack Developer (Java, Spring Boot, ReactJS)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "37725c6e5273f29d": {
+   "c": "ubs",
+   "t": "AI Engineer (Forward Deployed), AI Solutions",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "379f34ac3ad5a676": {
+   "c": "ubs",
+   "t": "AI Pod Technical Lead, AI Solutions",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "700d22385860bdaa": {
+   "c": "gebbs healthcare solutions",
+   "t": "Vice President - Customer Engineering ( US Healthcare)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "c15a1021e5d7c220": {
+   "c": "people tech technology",
+   "t": "Forward Deployed Software Engineer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "ddcc3cb9c75f8a95": {
+   "c": "hireflex247 india",
+   "t": "AI / LLM Engineer – Contract",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "1da48f4c29c57f02": {
+   "c": "cognna",
+   "t": "Staff AI Engineer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "e0498cedc35fc36f": {
+   "c": "cognna",
+   "t": "Senior Data Engineer - 3-months Contract",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "01746b410387b8ee": {
+   "c": "follex technology solutions",
+   "t": "Artificial Intelligence Engineer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "1db0040e6356fc5e": {
+   "c": "urbanfix",
+   "t": "Senior Artificial Intelligence Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "2b95a72fc74b9599": {
+   "c": "teertham",
+   "t": "Agentic AI engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "ccdc536c351c13f8": {
+   "c": "kkr",
+   "t": "AI Engineer - AI, Data & Platforms - Assistant Vice President/Vice President",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "2c4dc491d6a98095": {
+   "c": "the hartford india",
+   "t": "Lead Software Engineer – AI & Agentic Engineering",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "c6d1297a74fa9a06": {
+   "c": "milliman india",
+   "t": "AI Engineer III",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "164b0560c6f86929": {
+   "c": "milliman india",
+   "t": "AI ML Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "a6833a676170c2a1": {
+   "c": "pssglobaltech",
+   "t": "Senior Backend Engineer – Python/TypeScript, LLM & AI Agents (Remote)",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "500b33eaf3c345e8": {
+   "c": "newsweek",
+   "t": "AI Engineer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "f36f569f5384324d": {
+   "c": "edmyst",
+   "t": "Head of Technology & Solutions (AI SaaS / GovTech Product)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "86840b0ee442a5f3": {
+   "c": "synoris",
+   "t": "Forward Deployment Engineer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "93734c3c70f790c5": {
+   "c": "aditi consulting",
+   "t": "API Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "9b901d9ddc4875f7": {
+   "c": "archer",
+   "t": "AI Native Software Engineer (Java Full Stack Development, 5-7 yrs)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "bb34cc3c02fb3824": {
+   "c": "citi",
+   "t": "Java Senior Programmer Analyst",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "36970e9176b9190a": {
+   "c": "citi",
+   "t": "Applications Development - Assistant Vice President",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "2efec05d55604e26": {
+   "c": "raspberry infosystems",
+   "t": "Software Support Executive",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "cd4f6aaad36796ec": {
+   "c": "infosys",
+   "t": "Java Developer with Kafka_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "950504e523049594": {
+   "c": "colan infotech",
+   "t": "Xstore Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "dbf1af26a2e82a23": {
+   "c": "infosys",
+   "t": "ava Full stack Developer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "aaf9c3bffda721b2": {
+   "c": "siri tech solutions",
+   "t": "Java Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "6ecba290eb611b73": {
+   "c": "infosys",
+   "t": "Java Spring Boot Microservices Developer(5-15 Years)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "54b76ee4692e34fc": {
+   "c": "mphasis",
+   "t": "Senior Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5fe17057d80a049e": {
+   "c": "simplotel",
+   "t": "Interesting Job Opportunity: Simplotel Technologies - Senior Software Engineer - Java/Spring Boot",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "c089ee17fd79aac9": {
+   "c": "erelego technologies pvt ltd etpl",
+   "t": "Staff Engineer (Java)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5e85b6e2bb4802b2": {
+   "c": "amazon music",
+   "t": "Sr. Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "115b2f3e892b8512": {
+   "c": "solarwinds",
+   "t": "Senior Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "b0dcc6e800e6c1f5": {
+   "c": "levi strauss co",
+   "t": "Engineer III, Software",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "c0baa12e19efe623": {
+   "c": "amazon",
+   "t": "Software dev engineer, WWGST Workforce management",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "cb5f00ae3d9aaa9a": {
+   "c": "aditi consulting",
+   "t": "Software Dev Engineer I",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "56e1ded721389b99": {
+   "c": "cs for all",
+   "t": "Product Engineers-II (Bengaluru)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "34226d9d73ac5e8d": {
+   "c": "talentrabbit",
+   "t": "Android Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "1a6f9e2cb9b921df": {
+   "c": "thomson reuters",
+   "t": "Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "776b80785b195810": {
+   "c": "motorola solutions",
+   "t": "Software Engineer (Java, Android/Kotlin/IOS/Javascript)",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "226e716cd26fbc40": {
+   "c": "ring",
+   "t": "Software Development Engineer, Sidewalk Cloud, Sidewalk Cloud",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "447a3b90cbfdcf67": {
+   "c": "infosys",
+   "t": "ava Full stack Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "3e5a0f03d975c521": {
+   "c": "infosys",
+   "t": "PLM Windchill Consultant",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "6f3f697588a2f6c5": {
+   "c": "alphasense",
+   "t": "Join AlphaSense India Talent Community",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "cf7a04dc91a43a56": {
+   "c": "amazon music",
+   "t": "Software Development Engineer II, Amazon Music International Tech",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "436e640b81ed42db": {
+   "c": "infosys",
+   "t": "Java Developer with Kafka_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "1a766de2ae4ed601": {
+   "c": "radial inc",
+   "t": "Principal - bnode",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "f3b8077e4ecaa812": {
+   "c": "valeo",
+   "t": "Technical Lead - GISOCC Office IS",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "cb0e491e36121330": {
+   "c": "altraize",
+   "t": "SPFx Developer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "1bf16322943047bb": {
+   "c": "walmart global tech india",
+   "t": "STAFF, SOFTWARE ENGINEER - Full Stack",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "4b86425e0816d990": {
+   "c": "amazon",
+   "t": "SDE II, Amazon Business India",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5c51ab8679c8aa86": {
+   "c": "syndigo",
+   "t": "Senior Software Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "dec04319c7944956": {
+   "c": "amazon",
+   "t": "Software Development Engineer, Amazon Business India",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "5d3a3dce3202e9c5": {
+   "c": "ge vernova",
+   "t": "Staff Software Engineer- C# Fullstack",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "a0726470f5323fcd": {
+   "c": "edmyst",
+   "t": "Forward Deployment Engineer (FDE)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "72d7c97bdcf10776": {
+   "c": "think people solutions",
+   "t": "Ping Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "a6178336dd2450a9": {
+   "c": "infosys",
+   "t": "Java spring microservices (5-9 Years)",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "7b8f5b68673da1f1": {
+   "c": "fujitsu",
+   "t": "Senior Technical Consultant - Oracle Integration Cloud (OIC) - 16007 - FJ11",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "6fe3fe9f722f8fc0": {
+   "c": "grundfos",
+   "t": "IS Senior System Engineer",
+   "d": "2027-01-01",
+   "s": "LinkedIn"
+  },
+  "8d76d38e76cb2ea4": {
+   "c": "infosys",
+   "t": "Java Spring boot Microservices",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "aaea0e26f9c83526": {
+   "c": "infosys",
+   "t": "Java Springboot Microservices, Rest API",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "ff2fc81d075f189d": {
+   "c": "deutsche bank",
+   "t": "Full Stack Engineer, AS",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "3137ae6f75f86910": {
+   "c": "hsbc",
+   "t": "Lead engineering manager / Associate Director, Software Engineering Specialist",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "958f85ba5a01a76d": {
+   "c": "aic iron industries",
+   "t": "Software Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "ef16af881abb6b22": {
+   "c": "siri tech solutions",
+   "t": "Java Developer",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "2fae804a7358a04c": {
+   "c": "infosys",
+   "t": "Java Developer with Kafka_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "485db0fb51b18198": {
+   "c": "infosys",
+   "t": "Java Developer with Kafka_2027",
+   "d": "2027-01-01",
+   "s": "Naukri"
+  },
+  "d58673c18697dc5c": {
+   "c": "numerix",
+   "t": "Lead Software Developer",
+   "d": "2027-01-01",
+   "s": "Indeed"
+  },
+  "ef7c56478972bd35": {
+   "c": "databricks",
+   "t": "Revenue Operations Manager",
+   "d": "2027-01-01",
+   "s": "Career page"
+  },
+  "272ebc4b51cb4a8d": {
+   "c": "mongodb",
+   "t": "Senior Manager, Strategic Intelligence",
+   "d": "2027-01-01",
+   "s": "Career page"
   }
  },
  "board_counts": {
@@ -185870,6 +186650,10 @@
    "2026-12-31": {
     "total": 684,
     "india": 48
+   },
+   "2027-01-01": {
+    "total": 683,
+    "india": 48
    }
   },
   "mongodb": {
@@ -186172,6 +186956,10 @@
    "2026-12-31": {
     "total": 430,
     "india": 83
+   },
+   "2027-01-01": {
+    "total": 426,
+    "india": 83
    }
   },
   "twilio": {
@@ -186472,6 +187260,10 @@
     "india": 10
    },
    "2026-12-31": {
+    "total": 111,
+    "india": 10
+   },
+   "2027-01-01": {
     "total": 111,
     "india": 10
    }
@@ -186776,6 +187568,10 @@
    "2026-12-31": {
     "total": 295,
     "india": 9
+   },
+   "2027-01-01": {
+    "total": 293,
+    "india": 9
    }
   },
   "gitlab": {
@@ -187078,6 +187874,10 @@
    "2026-12-31": {
     "total": 243,
     "india": 17
+   },
+   "2027-01-01": {
+    "total": 242,
+    "india": 17
    }
   },
   "cred": {
@@ -187378,6 +188178,10 @@
     "india": 8
    },
    "2026-12-31": {
+    "total": 12,
+    "india": 8
+   },
+   "2027-01-01": {
     "total": 12,
     "india": 8
    }
@@ -187682,6 +188486,10 @@
    "2026-12-31": {
     "total": 61,
     "india": 60
+   },
+   "2027-01-01": {
+    "total": 61,
+    "india": 60
    }
   },
   "sarvam ai": {
@@ -187984,391 +188792,14 @@
    "2026-12-31": {
     "total": 48,
     "india": 48
+   },
+   "2027-01-01": {
+    "total": 48,
+    "india": 48
    }
   }
  },
  "shortlist": {
-  "2026-12-25": [
-   {
-    "title": "Python Developer",
-    "company": "Red Falcon",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://www.linkedin.com/jobs/view/4505202406",
-    "description": "**Python Developer | WarmGTM**\n**Location:**\nRemote\n**Type:**\nFull-time\n**Experience:**\n2-4 years\n**About us**\nWarmGTM helps outreach agencies and sales teams find warm leads on LinkedIn and turn them into conversations. Behind that is a lot of data to collect, clean and score, and our customers rely on it being accurate every day.\n**The role**\nYou'll build the Python services that process lead data, score prospects and power our AI features. You'll work closely with product and the wider engineering team, and own features from first discussion to release.\n**What you'll do**\n* Build and mainta",
-    "salary_text": "",
-    "experience_text": "",
-    "posted": "2026-12-24",
-    "source": "LinkedIn",
-    "remote": false,
-    "workplace": "",
-    "id": "95a2b0bbbaea2c8b",
-    "role_bucket": "python_backend",
-    "salary_min_lpa": 8.0,
-    "salary_max_lpa": 14.0,
-    "salary_estimated": true,
-    "exp_min": 2.0,
-    "exp_max": 4.0,
-    "prescore": 15,
-    "fit": {
-     "job": "J2",
-     "fit_score": 90,
-     "role_type": "python_backend",
-     "summary": "This role is an exceptional match for the candidate's core stack of Python backend development, FastAPI, PostgreSQL, and practical integration of LLM APIs and Model Context Protocol (MCP).",
-     "matched_skills": [
-      "Python",
-      "FastAPI & Django",
-      "PostgreSQL",
-      "REST APIs",
-      "LLM APIs & Prompt Design",
-      "MCP & AI Agents"
-     ],
-     "gaps": [
-      "Celery / Redis background workers",
-      "LinkedIn lead data enrichment domain experience"
-     ],
-     "experience_ok": true,
-     "remote_open_to_india": true,
-     "salary_estimate_lpa": {
-      "min": 8.0,
-      "max": 14.0
-     },
-     "application_note": "I have over two years of practical experience engineering production Python backends using FastAPI, Django, and PostgreSQL with row-level concurrency controls. My background includes building custom Model Context Protocol (MCP) implementations, multi-agent workflows, and automated RAG pipelines with OpenAI and Gemini models. I maintain disciplined software practices using comprehensive pytest suites, Docker containerization, and cloud deployments across AWS and GCP."
-    },
-    "trend": {
-     "label": "Steady",
-     "tone": "neutral",
-     "detail": "1 new roles in the last 14 days, 0 in the 14 before",
-     "board": "",
-     "recent": 1
-    },
-    "first_seen": "2026-12-25"
-   },
-   {
-    "title": "Ai Ml Engineer",
-    "company": "Movate Technologies",
-    "location": "Chennai, Hyderabad, Bengaluru, India",
-    "url": "https://www.naukri.com/job-listings-ai-ml-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-3-years-251226009099",
-    "description": "**Interested candidates can share their resumes via WhatsApp at 9154684326.**\n**Job Description: AI/ML Engineer**\n**Company:** Movate\n**Job Title:** AI/ML Engineer (Artificial Intelligence & Machine Learning)\n**Experience:** 38 Years\n**Location:** Bangalore / Hyderabad / Chennai\n**Employment Type:** Full-Time\n**Work Mode:** Hybrid / Work from Office\n*Note: Experience, locations, and work mode are suggested and can be adjusted based on the hiring requirement.*\nJob Summary\nWe are looking for an experienced **AI/ML Engineer** with strong expertise in Python, Machine Learning, Deep Learning, Gener",
-    "salary_text": "",
-    "experience_text": "0-3 Yrs",
-    "posted": "2026-12-25",
-    "source": "Naukri",
-    "remote": false,
-    "workplace": "Work from office",
-    "id": "2c55c8e682c9ec1a",
-    "role_bucket": "ai_engineer",
-    "salary_min_lpa": 6.0,
-    "salary_max_lpa": 9.0,
-    "salary_estimated": true,
-    "exp_min": 0.0,
-    "exp_max": 3.0,
-    "prescore": 11,
-    "fit": {
-     "job": "J1",
-     "fit_score": 85,
-     "role_type": "ai_engineer",
-     "summary": "Strong alignment with the candidate's core skills in Python, FastAPI, RAG, and Generative AI, matching the 0-3 years experience band.",
-     "matched_skills": [
-      "Python",
-      "Generative AI",
-      "LLMs",
-      "RAG",
-      "FastAPI",
-      "AWS"
-     ],
-     "gaps": [
-      "Formal MLOps pipelines experience",
-      "Deep Learning model training from scratch"
-     ],
-     "experience_ok": true,
-     "remote_open_to_india": false,
-     "salary_estimate_lpa": {
-      "min": 6.0,
-      "max": 9.0
-     },
-     "application_note": "Akash brings strong hands-on experience building production-grade Generative AI applications, agentic workflows, and high-concurrency RAG architectures using Python and FastAPI. In his current role and freelance work, he has engineered multi-tenant SaaS platforms utilising vector search and LLMs integrated with cloud backends. He holds a Microsoft Certification in Azure AI Apps and Agents and is eager to apply his expertise in deploying scalable AI/ML solutions at Movate. He is based in Coimbatore and available for hybrid roles in Chennai or Bangalore."
-    },
-    "trend": {
-     "label": "Hiring more",
-     "tone": "up",
-     "detail": "8 new roles in the last 14 days, 1 in the 14 before",
-     "board": "",
-     "recent": 8
-    },
-    "first_seen": "2026-12-25"
-   },
-   {
-    "title": "Agentic Analytics Engineer-IT",
-    "company": "Axiom",
-    "location": "Chennai, Tamil Nadu, India",
-    "url": "https://www.linkedin.com/jobs/view/4496613266",
-    "description": "",
-    "salary_text": "",
-    "experience_text": "",
-    "posted": "2026-12-24",
-    "source": "LinkedIn",
-    "remote": false,
-    "workplace": "",
-    "id": "57c9316137c4969c",
-    "role_bucket": "ai_engineer",
-    "salary_min_lpa": 7.0,
-    "salary_max_lpa": 12.0,
-    "salary_estimated": true,
-    "exp_min": null,
-    "exp_max": null,
-    "prescore": 2,
-    "fit": {
-     "job": "J2",
-     "fit_score": 85,
-     "role_type": "ai_engineer",
-     "summary": "Near-perfect match in Chennai that directly aligns with Akash's specialized expertise in agentic architectures, multi-agent orchestration, and analytics data validation.",
-     "matched_skills": [
-      "Agentic Architectures",
-      "Multi-Agent Orchestration",
-      "Google ADK",
-      "Enterprise RAG",
-      "Python",
-      "Azure AI"
-     ],
-     "gaps": [
-      "IT enterprise BI toolstack experience",
-      "Legacy enterprise IT data pipeline knowledge"
-     ],
-     "experience_ok": true,
-     "remote_open_to_india": null,
-     "salary_estimate_lpa": {
-      "min": 7,
-      "max": 12
-     },
-     "application_note": "I have specialized experience engineering production-grade agentic AI systems, enterprise RAG workflows, and multi-agent orchestration. At Emergere Computing Solutions and across 20+ freelance deployments, I built agentic tool-calling workflows using Google ADK, Vertex AI Gemini, and Azure AI frameworks. I am also a Microsoft Certified Azure AI Apps and Agents Developer Associate with extensive experience in automated data validation pipelines and hybrid retrieval systems. I would welcome the opportunity to drive agentic analytics solutions for Axiom in Chennai."
-    },
-    "trend": {
-     "label": "Steady",
-     "tone": "neutral",
-     "detail": "1 new roles in the last 14 days, 1 in the 14 before",
-     "board": "",
-     "recent": 1
-    },
-    "first_seen": "2026-12-25"
-   },
-   {
-    "title": "Software Engineer – Agentic AI & Full Stack",
-    "company": "ComplySec360™ by ENGAIZ",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://www.linkedin.com/jobs/view/4505220025",
-    "description": "**Career Path: Technical Lead**\nENGAIZ is an AI-native technology company building next-generation enterprise platforms focused on Agentic AI, governed digital workforces, cybersecurity, governance, risk and compliance (GRC).\nWe are looking for an ambitious, hands-on Software Engineer who is passionate about building AI-native products, solving complex technical challenges and taking ownership beyond assigned development tasks.\nFor the right candidate, this role offers an opportunity to grow into a Technical Lead position.\n**Key Responsibilities**\n* Design, develop, test and deploy AI-powered ",
-    "salary_text": "",
-    "experience_text": "",
-    "posted": "2026-12-24",
-    "source": "LinkedIn",
-    "remote": false,
-    "workplace": "",
-    "id": "3baa2119d6b136e4",
-    "role_bucket": "ai_engineer",
-    "salary_min_lpa": 7.0,
-    "salary_max_lpa": 12.0,
-    "salary_estimated": true,
-    "exp_min": 1.0,
-    "exp_max": 3.0,
-    "prescore": 12,
-    "fit": {
-     "job": "J4",
-     "fit_score": 82,
-     "role_type": "ai_engineer",
-     "summary": "Strong fit for the candidate's agentic AI, MCP, FastAPI, and PostgreSQL background within the 1-3 years experience bracket, with frontend full-stack requirements being the only notable gap.",
-     "matched_skills": [
-      "Agentic AI & LLMs",
-      "MCP",
-      "FastAPI",
-      "PostgreSQL",
-      "ChromaDB",
-      "Docker & CI/CD"
-     ],
-     "gaps": [
-      "Frontend development (Next.js, React, TypeScript)",
-      "Langfuse & SigNoz observability",
-      "Temporal workflow orchestration"
-     ],
-     "experience_ok": true,
-     "remote_open_to_india": false,
-     "salary_estimate_lpa": {
-      "min": 7.0,
-      "max": 12.0
-     },
-     "application_note": "I specialize in building multi-tenant GenAI services, agentic workflows, and custom Model Context Protocol (MCP) implementations using Python and FastAPI. In my recent work, I built multi-tenant RAG systems with ChromaDB and PostgreSQL, enforcing tenant isolation and role-based security. While my primary expertise is on backend and AI engineering rather than Next.js, I have practical experience managing containerized CI/CD deployments and cloud integrations."
-    },
-    "trend": {
-     "label": "Steady",
-     "tone": "neutral",
-     "detail": "1 new roles in the last 14 days, 0 in the 14 before",
-     "board": "",
-     "recent": 1
-    },
-    "first_seen": "2026-12-25"
-   },
-   {
-    "title": "Forward deployed Engineer",
-    "company": "Acuity Analytics",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://www.linkedin.com/jobs/view/4506177630",
-    "description": "",
-    "salary_text": "",
-    "experience_text": "",
-    "posted": "2026-12-24",
-    "source": "LinkedIn",
-    "remote": false,
-    "workplace": "",
-    "id": "c4b8f709a6c5356d",
-    "role_bucket": "fde",
-    "salary_min_lpa": 8.0,
-    "salary_max_lpa": 14.0,
-    "salary_estimated": true,
-    "exp_min": null,
-    "exp_max": null,
-    "prescore": 2,
-    "fit": {
-     "job": "J3",
-     "fit_score": 82,
-     "role_type": "fde",
-     "summary": "Strong alignment with Akash's target Forward Deployed Engineer role in Bengaluru, leveraging his track record of end-to-end client delivery, multi-tenant SaaS architectures, and third-party integrations.",
-     "matched_skills": [
-      "System Architecture",
-      "Python",
-      "Enterprise Webhooks",
-      "OAuth 2.0 Security",
-      "Cloud Infrastructure (AWS/GCP)",
-      "Event-Driven Patterns"
-     ],
-     "gaps": [
-      "Client-facing enterprise deployment consulting track record at scale",
-      "Domain-specific financial analytics platform experience"
-     ],
-     "experience_ok": true,
-     "remote_open_to_india": null,
-     "salary_estimate_lpa": {
-      "min": 8,
-      "max": 14
-     },
-     "application_note": "I have delivered and deployed over 20 production-grade AI and backend applications, taking projects from architectural design to cloud deployment on AWS and GCP. My experience includes implementing multi-tenant OAuth 2.0 integrations with Jira and Stripe Connect, alongside handling complex PostgreSQL concurrency control and event-driven vector synchronisation. Having managed client-facing delivery as an independent engineer alongside enterprise SaaS development, I am well-suited to bridge technical solutions and customer deployment at Acuity Analytics in Bengaluru."
-    },
-    "trend": {
-     "label": "Hiring less",
-     "tone": "down",
-     "detail": "6 new roles in the last 14 days, 9 in the 14 before",
-     "board": "",
-     "recent": 6
-    },
-    "first_seen": "2026-12-25"
-   },
-   {
-    "title": "Applied AI Engineer",
-    "company": "OpenAI",
-    "location": "Bengaluru East, Karnataka, India",
-    "url": "https://www.linkedin.com/jobs/view/4497118495",
-    "description": "**About The Team**\nOpenAI’s Applied AI Engineering team helps organizations turn frontier AI capabilities into safe, reliable, and high-impact production systems. We work with customer executives, product and engineering teams, security leaders, and transformation teams to identify valuable opportunities, accelerate technical implementation, and scale what works. Enterprise deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change. We turn",
-    "salary_text": "",
-    "experience_text": "",
-    "posted": "2026-12-24",
-    "source": "LinkedIn",
-    "remote": false,
-    "workplace": "",
-    "id": "d4e3512f67da941e",
-    "role_bucket": "fde",
-    "salary_min_lpa": 12.0,
-    "salary_max_lpa": 20.0,
-    "salary_estimated": true,
-    "exp_min": null,
-    "exp_max": null,
-    "prescore": 6,
-    "fit": {
-     "job": "J3",
-     "fit_score": 75,
-     "role_type": "fde",
-     "summary": "Great match for Applied AI Engineering and deployment, though OpenAI roles are exceptionally competitive and usually demand extensive industry seniority.",
-     "matched_skills": [
-      "Python",
-      "Retrieval-Augmented Generation (RAG)",
-      "Vector Search",
-      "Enterprise Integrations",
-      "System Architecture",
-      "Evaluation Systems"
-     ],
-     "gaps": [
-      "Direct enterprise-facing customer engineering tenure at scale",
-      "Years of experience level typically expected for frontier AI labs"
-     ],
-     "experience_ok": true,
-     "remote_open_to_india": false,
-     "salary_estimate_lpa": {
-      "min": 12.0,
-      "max": 20.0
-     },
-     "application_note": "Akash has delivered 20+ production-grade AI applications and custom multi-tenant RAG pipelines using OpenAI, Gemini, and local models. His technical background covers Python backend development, guardrails, vector search, and hybrid retrieval architectures designed for enterprise SaaS. He holds a Microsoft certification in Azure AI Apps and Agents and has hands-on experience transitioning AI prototypes into production. He is enthusiastic about helping organizations build reliable AI systems from Bangalore."
-    },
-    "trend": {
-     "label": "Steady",
-     "tone": "neutral",
-     "detail": "2 new roles in the last 14 days, 0 in the 14 before",
-     "board": "",
-     "recent": 2
-    },
-    "first_seen": "2026-12-25"
-   },
-   {
-    "title": "Software Engineer (004)",
-    "company": "Cisco",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://www.linkedin.com/jobs/view/4506173142",
-    "description": "",
-    "salary_text": "",
-    "experience_text": "",
-    "posted": "2026-12-24",
-    "source": "LinkedIn",
-    "remote": false,
-    "workplace": "",
-    "id": "02f4bf139e42d873",
-    "role_bucket": "python_backend",
-    "salary_min_lpa": 10.0,
-    "salary_max_lpa": 16.0,
-    "salary_estimated": true,
-    "exp_min": null,
-    "exp_max": null,
-    "prescore": 2,
-    "fit": {
-     "job": "J1",
-     "fit_score": 68,
-     "role_type": "python_backend",
-     "summary": "Fits well as an early-career software engineering role in Bengaluru matching Akash's core CS background, Python backend skills, and cloud experience, though Cisco often requires low-level networking or C++ fundamentals.",
-     "matched_skills": [
-      "Python",
-      "RESTful APIs",
-      "PostgreSQL",
-      "Docker",
-      "CI/CD Automation",
-      "Linux Administration"
-     ],
-     "gaps": [
-      "C/C++ or systems programming",
-      "Enterprise networking protocols"
-     ],
-     "experience_ok": true,
-     "remote_open_to_india": null,
-     "salary_estimate_lpa": {
-      "min": 10,
-      "max": 16
-     },
-     "application_note": "I am a Computer Science graduate with hands-on experience building high-concurrency Python backend services, asynchronous RESTful APIs, and relational database schemas. At Emergere Computing Solutions, I architected microservices using FastAPI and Django, automated test suites with Pytest, and deployed containerized applications via AWS and GCP CI/CD pipelines. My background covers PostgreSQL concurrency control, RBAC security, and Linux administration. I welcome the opportunity to bring my backend engineering and system design skills to Cisco in Bengaluru."
-    },
-    "trend": {
-     "label": "Hiring less",
-     "tone": "down",
-     "detail": "20 new roles in the last 14 days, 33 in the 14 before",
-     "board": "",
-     "recent": 20
-    },
-    "first_seen": "2026-12-25"
-   }
-  ],
   "2026-12-26": [
    {
     "title": "Software Engineer - Platforms",
@@ -189463,57 +189894,66 @@
     },
     "first_seen": "2026-12-31"
    }
+  ],
+  "2027-01-01": [
+   {
+    "title": "AI Engineer",
+    "company": "Newsweek",
+    "location": "Remote, India",
+    "url": "https://in.indeed.com/viewjob?jk=a8aaab80aea26297",
+    "description": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York City, Newsweek also publishes international editions in EMEA and Asia.\n**AI Engineer**\n**Applied AI & Data Platforms****| Newsweek**\n**About the Role**\nNewsweek is seeking an AI Engineer to design, build, and operate practical AI-powered applications, intelligent data tools, and automation that suppo",
+    "salary_text": "",
+    "experience_text": "",
+    "posted": "2026-12-31",
+    "source": "Indeed",
+    "remote": true,
+    "workplace": "",
+    "id": "500b33eaf3c345e8",
+    "role_bucket": "ai_engineer",
+    "salary_min_lpa": 10.0,
+    "salary_max_lpa": 18.0,
+    "salary_estimated": true,
+    "exp_min": null,
+    "exp_max": null,
+    "prescore": 18,
+    "fit": {
+     "job": "J1",
+     "fit_score": 86,
+     "role_type": "ai_engineer",
+     "summary": "Strong fit for the candidate's applied GenAI, RAG, and Python backend background, though lacks direct BigQuery ranking platform experience.",
+     "matched_skills": [
+      "Python",
+      "Retrieval-Augmented Generation (RAG)",
+      "Tool-using AI agents",
+      "Structured outputs",
+      "REST APIs",
+      "SQL"
+     ],
+     "gaps": [
+      "BigQuery",
+      "Rankings data warehouse design",
+      "Jupyter notebook enterprise workflow distribution"
+     ],
+     "experience_ok": true,
+     "remote_open_to_india": true,
+     "salary_estimate_lpa": {
+      "min": 10,
+      "max": 18
+     },
+     "application_note": "I have engineered production-grade Generative AI applications and multi-tenant RAG systems using Python, FastAPI, and Vertex AI. My experience includes designing hybrid retrieval (SQL + vector) mechanisms with intent routing and strict guardrails to produce deterministic, structured outputs. Additionally, I build automated backend pipelines on GCP Cloud Run and PostgreSQL to handle complex data workflows reliably."
+    },
+    "trend": {
+     "label": "Steady",
+     "tone": "neutral",
+     "detail": "1 new roles in the last 14 days, 0 in the 14 before",
+     "board": "",
+     "recent": 1
+    },
+    "first_seen": "2027-01-01"
+   }
   ]
  },
  "runs": [
-  {
-   "date": "2026-12-04",
-   "time": "08:04",
-   "collected": 3053,
-   "unique": 2630,
-   "new": 473,
-   "passed_filters": 16,
-   "scored": 16,
-   "shortlisted": 6,
-   "ai_scoring": true,
-   "ai_scored": 16,
-   "carried_over": 0,
-   "notes": [],
-   "sources": {
-    "LinkedIn": {
-     "jobs": 310,
-     "searches": 28,
-     "failed": 0
-    },
-    "Indeed": {
-     "jobs": 284,
-     "searches": 28,
-     "failed": 0
-    },
-    "Naukri": {
-     "jobs": 340,
-     "searches": 28,
-     "failed": 0
-    },
-    "Career pages": {
-     "jobs": 2119,
-     "companies": 8
-    }
-   },
-   "skipped": {
-    "title excluded (seniority or stack)": 305,
-    "not a target role": 108,
-    "outside Bangalore/Chennai": 28,
-    "needs more experience": 14,
-    "AI: experience level doesn't fit": 6,
-    "fit score too low": 3,
-    "remote but not open to India": 2,
-    "salary unknown and not estimable": 1
-   },
-   "errors": [],
-   "tracking_days": 50,
-   "mock": false
-  },
   {
    "date": "2026-12-05",
    "time": "15:19",
@@ -190885,6 +191325,53 @@
    },
    "errors": [],
    "tracking_days": 77,
+   "mock": false
+  },
+  {
+   "date": "2027-01-01",
+   "time": "17:01",
+   "collected": 2318,
+   "unique": 2064,
+   "new": 130,
+   "passed_filters": 5,
+   "scored": 5,
+   "shortlisted": 1,
+   "ai_scoring": true,
+   "ai_scored": 5,
+   "carried_over": 0,
+   "notes": [],
+   "sources": {
+    "LinkedIn": {
+     "jobs": 170,
+     "searches": 19,
+     "failed": 0
+    },
+    "Indeed": {
+     "jobs": 46,
+     "searches": 19,
+     "failed": 0
+    },
+    "Naukri": {
+     "jobs": 226,
+     "searches": 19,
+     "failed": 0
+    },
+    "Career pages": {
+     "jobs": 1876,
+     "companies": 8
+    }
+   },
+   "skipped": {
+    "title excluded (seniority or stack)": 72,
+    "not a target role": 34,
+    "outside Bangalore/Chennai": 9,
+    "description excluded (unwanted stack)": 9,
+    "AI: experience level doesn't fit": 3,
+    "needs more experience": 1,
+    "fit score too low": 1
+   },
+   "errors": [],
+   "tracking_days": 78,
    "mock": false
   }
  ],
